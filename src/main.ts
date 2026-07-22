@@ -17,7 +17,7 @@ async function bootstrap() {
   app.useGlobalInterceptors(new ResponseInterceptor());
   const config = new DocumentBuilder()
     .setTitle('Vd')
-    .setDescription('Test Chating WebApplication')
+    .setDescription('Demo Live Chat WebApplication')
     .setVersion('1.0')
     .addBearerAuth(
       {
