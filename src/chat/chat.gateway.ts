@@ -77,7 +77,6 @@ export class ChatGateway {
     @MessageBody() data: { roomId: string },
   ) {
     socket.join(data.roomId);
-    console.log(`${socket.id} joined room ${data.roomId}`);
     const history = await this.prismaService.message.findMany({
       where: { roomId: data.roomId },
       orderBy: { createdAt: 'asc' },

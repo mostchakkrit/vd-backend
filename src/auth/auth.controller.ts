@@ -25,7 +25,6 @@ export class AuthController {
   @Get('socket-token')
   @ApiBearerAuth('access-token')
   getData(@Req() req: Request) {
-    console.log('REQ', req.headers);
     const authHeader = req.headers?.authorization;
     const token = authHeader?.replace('Bearer ', '');
     return { accessToken: token };
